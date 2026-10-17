@@ -12,6 +12,10 @@ This academic project adapted a Deep Q-Network workflow for the Space Invaders e
 - Iterative policy optimization
 - Neural-network action-value estimation
 
+## Reproducibility note
+
+This repository currently contains demonstration videos and documentation, **not the original training notebook, model weights, training logs, or an executable training pipeline**. The videos show two recorded gameplay examples; they do not establish a quantified learning improvement or make the experiment reproducible. The original source has not yet been recovered.
+
 ## Training Demonstration
 
 ### Early Training
@@ -28,7 +32,7 @@ After additional training, the agent moves more purposefully, positions itself b
 
 ## Observations
 
-The later gameplay demonstrates visible behavioral improvement compared with the initial policy. Longer training, slower epsilon decay, and a larger replay buffer could further improve stability and performance.
+The later video appears to show more purposeful gameplay than the early example, but no saved evaluation metrics are available here to verify a performance improvement. Longer training, slower epsilon decay, and a larger replay buffer could further improve stability and performance.
 
 ## Repository Structure
 
